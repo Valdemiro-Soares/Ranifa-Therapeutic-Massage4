@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranifa Therapeutic Massage</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+    <link id="u-theme-google-font" rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700,700i,900,900i|Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    
+</head>
+<body>
+    <!-- Header/Navbar -->
+<header class="bg-pink-500 shadow-sm fixed w-full z-50">
+  <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+    <div class="flex items-center">
+      <div class="text-2xl font-bold text-black">Ranifa Therapeutic Massage</div>
+    </div>
+
+    <!-- Menu desktop -->
+    <nav class="hidden md:block">
+      <ul class="flex space-x-8">
+        <li><a href="#home" class="nav-link text-black hover:text-white">Início</a></li>
+        <li><a href="#services" class="nav-link text-black hover:text-white">Serviços</a></li>
+        <li><a href="#gallery" class="nav-link text-black hover:text-white">Galeria</a></li>
+        <li><a href="#testimonials" class="nav-link text-black hover:text-white">Depoimentos</a></li>
+        <li><a href="#contact" class="nav-link text-black hover:text-white">Contato</a></li>
+      </ul>
+    </nav>
+
+    <!-- Botão mobile -->
+    <button id="menu-btn" class="md:hidden focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Menu mobile (escondido por padrão) -->
+  <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+    <ul class="space-y-3">
+      <li><a href="#home" class="block text-black hover:text-white">Início</a></li>
+      <li><a href="#services" class="block text-black hover:text-white">Serviços</a></li>
+      <li><a href="#gallery" class="block text-black hover:text-white">Galeria</a></li>
+      <li><a href="#testimonials" class="block text-black hover:text-white">Depoimentos</a></li>
+      <li><a href="#contact" class="block text-black hover:text-white">Contato</a></li>
+    </ul>
+  </div>
+        
+
+    <script>
+        const btn = document.getElementById("menu-btn");
+        const menu = document.getElementById("mobile-menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    </script>
+
+    </header>
+   
+
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 bg-light">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-rose-600 to-pink-700">Transforme suas unhas em arte 💖</h1>
+                <p class="text-lg text-gray-600 mb-8">Agendamentos rápidos, resultados incríveis. Reserve já!</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="https://wa.me/5511998654322?text=Ol%C3%A1%2C+gostaria+de+agendar+um+hor%C3%A1rio+para+unhas+%F0%9F%92%85" class="btn btn-primary text-white px-6 py-3 rounded-lg font-medium text-center"><span class="mr-2">💅</span> Agende agora</a>
+                    <a href="#services" class="btn bg-white text-primary border border-primary px-6 py-3 rounded-lg font-medium text-center">Nossos serviços</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="assets/image3.jpg">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+
+      <section class="u-section-5">
+        <div class="u-svg-bg">
+          <svg viewBox="0 0 1440 690" xmlns="http://www.w3.org/2000/svg">
+              <path d="M 0,700 L 0,700 C 234.5,538.5 469,377 709,377 C 949,377 1194.5,538.5 1440,700 L 1440,700 L 0,700 Z" fill="#f78da7"></path>
+          </svg>
+        </div>
+
+        <h3 >Sobre mim e a minha Empresa</h3>
+
+        <div class="u-layout-wrap-1">
+          <div class="u-layout-cell">
+            <p>Sou Ranifa de Assunção, massoterapeuta certificada e fundadora da Ranifa Therapeutic Massage, especializada em aliviar dores musculares, reduzir o estresse e restaurar o equilíbrio físico e emocional através de técnicas terapêuticas baseadas em evidência científica.</p>
+          </div>
+          <div class="u-layout-cell">
+            <p>Oferecemos serviços de massagem terapêutica, relaxante, desportiva e tratamentos corporais personalizados, focados no alívio de dores musculares, redução do estresse e promoção do equilíbrio físico e emocional .</p>
+          </div>
+        </div>
+
+        <a href="#" class="u-btn-1">SABER MAIS</a>
+      </section>
+
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4"    style="color: var(--primary-color);" >Serviços Disponiveis</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-light p-8 rounded-lg">
+                    <div class="text-primary text-4xl mb-4">
+                        <img src="assets/unhas7.jpg" alt="Ícone de pincel artistico com detalhes rosa" class="w-16 h-16 object-cover rounded-full">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Massagem Terapêutica</h3>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">(Alívio de dores musculares)</h3>
+                    <p class="text-gray-600 mb-4">Reduzir a dor, melhorar seus movimentos e aumentar sua qualidade de vida, proporcionando um bem-estar que vai além do momento da sessão..</p>
+                 
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-light p-8 rounded-lg">
+                    <div class="text-primary text-4xl mb-4">
+                        <img src="assets/unhas8.jpg" alt="Ícone de unha decorada com cristais rosas" class="w-16 h-16 object-cover rounded-full">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Massagem Desportiva</h3>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">(Recuperação e prevenções de lesões)</h3>
+                    <p class="text-gray-600 mb-4">Técnicas específicas para aliviar dores musculares, soltar tensões profundas e melhorar a circulação, promovendo uma recuperação mais eficaz e segura..</p>
+                  
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-light p-8 rounded-lg">
+                    <div class="text-primary text-4xl mb-4">
+                        <img src="assets/unhas9.jpg" alt="Ícone de pé com unhas decoradas com coração" class="w-16 h-16 object-cover rounded-full">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Massagem Relaxante</h3>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">(Redução de estress e tensão)</h3>
+                    <p class="text-gray-600 mb-4">Terapia corporal focada na redução do stress e da tensão, utilizando movimentos suaves e harmoniosos que promovem relaxamento físico e mental.</p>
+               
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card bg-light p-8 rounded-lg">
+                    <div class="text-primary text-4xl mb-4">
+                        <img src="assets/unhas10.jpg" alt="Ícone de joia brilhante em formato de esmalte" class="w-16 h-16 object-cover rounded-full">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Massagem Crânio-facial</h3>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">(Relaxamento Profundo)</h3>
+                    <p class="text-gray-600 mb-4">Terapia relaxante focada na região do crânio, rosto, pescoço e ombros, ideal para aliviar o stress, a tensão mental e o cansaço do dia a dia..</p>
+             
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4"   style="color: var(--primary-color);"  >Nossos Trabalhos</h2>
+                <div class="w-20 h-1 bg-primary mx-auto" ></div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- Gallery Item 1 -->
+                
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="assets/unhas7.jpg" alt="Unhas longas em gel na cor rosa chiclete com glitter degradê e cristais" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="assets/unhas8.jpg" alt="Unhas quadradas curtas decoradas com pequenas conchas e detalhes náuticos em azul e branco" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="assets/unhas9.jpg" alt="Design geométrico moderno em preto e rosa neon com linhas precisas" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+    
+                    </div>
+                </div>
+              
+               <!-- Gallery Item 5 -->
+                <div class="gallery-item rounded-lg overflow-hidden">
+                    <img src="assets/unhas10.jpg" alt="Unhas longas em gel na cor rosa chiclete com glitter degradê e cristais" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">O que dizem nossas clientes</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card p-6 rounded-lg bg-light">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2c0796fe-abae-4543-a43e-0c48eda4912b.png" alt="Mulher sorrindo com cabelos castanhos e pele clara" class="w-12 h-12 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold text-gray-800">Ana Clara</h4>
+                            <div class="flex text-yellow-400">
+                                ★ ★ ★ ★ ★
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"A profissional da Ranifa Therapeutic Massage é incrível! Fiz uma massagem e saí completamente relaxada, exatamente como eu precisava. Recomendo muito!"</p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card p-6 rounded-lg bg-light">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/17e4c96d-4542-421e-b4f1-495c33827133.png" alt="Mulher jovem sorrindo com cabelos loiros e óculos escuros" class="w-12 h-12 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold text-gray-800">Juliana Ribeiro</h4>
+                            <div class="flex text-yellow-400">
+                                ★ ★ ★ ★ ★
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Nunca me senti tão bem cuidada! O ambiente é perfeito, super higiênico e a profissional tem muita paciência para entender exatamente o que queremos."</p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card p-6 rounded-lg bg-light">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4503f7d6-1a62-471e-9010-ae57ea534497.png" alt="Mulher madura sorrindo com cabelos pretos cortados na altura do ombro" class="w-12 h-12 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold text-gray-800">Márcia Andrade</h4>
+                            <div class="flex text-yellow-400">
+                                ★ ★ ★ ★ ★
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Fiz minha massagem aqui e foi a melhor escolha! Saí completamente relaxada e renovada, com uma sensação de bem-estar que durou por dias . Adorei!"
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Entre em contato</h2>
+                    <p class="mb-6">Agende seu horário ou tire suas dúvidas conosco. Estamos ansiosos para te atender!</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                            <span>Aveiro (Fitness Águeda)</span>
+                        </div>
+
+                        <div class="flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                            </svg>
+                            <span>(351) 961326135</span>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                            <span>ranifatome@gmail.com</span>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span>Aberto de segunda sexta das 9h as 17h</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h3 class="text-xl font-bold mb-4">Me siga nas redes sociais</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-white text-primary p-2 rounded-full">
+                               <img src="assets/image1.png" alt="Ícone do Instagram" width="24" height="24" viewBox="0 0 24 24" >
+                            </a>
+                            <a href="#" class="bg-white text-primary p-2 rounded-full">
+                               <img src="assets/image2.png" alt="Ícone do whatsapp" width="24" height="24" viewBox="0 0 24 24" >
+                            </a>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Agende seu horário</h3>
+                    <form id="contactForm" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-gray-700 mb-1">Nome completo</label>
+                            <input type="text" id="name" class="w-full bg-pink-100 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-gray-700 mb-1">E-mail</label>
+                            <input type="email" id="email" class="w-full  bg-pink-100 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+                        </div>
+                        
+                        <div>
+                            <label for="phone" class="block text-gray-700 mb-1">Telefone</label>
+                            <input type="tel" id="phone" class="w-full  bg-pink-100 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+                        </div>
+                        
+                        <div>
+                            <label for="service" class="block text-gray-700 mb-1">Serviço desejado</label>
+                            <select id="service" class="w-full px-4 py-2 border rounded-lg bg-pink-100 text-black focus:outline-none focus:ring-2 focus:ring-primary" required>
+                                <option value="">Selecione um serviço</option>
+                                <option value="manicure">Massagem Terapêutica</option>
+                                <option value="design">Massagem Desportiva</option>
+                                <option value="pedicure">Massagem Relaxante</option>
+                                <option value="alongamento">Massagem Crânio-facial</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="date" class="block text-gray-700 mb-1">Data preferencial</label>
+                            <input type="date" id="date" class="w-full bg-pink-100 px-4 py-2 border  text-black rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-gray-700 mb-1">Mensagem/adicionais</label>
+                            <textarea id="message" rows="3" class="w-full px-4 py-2 border rounded-lg focus:outline-none bg-pink-100 text-black focus:ring-2 focus:ring-primary"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary text-white px-6 py-3 rounded-lg font-medium w-full">Enviar solicitação</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- Aqui o script deve ficar -->
+<script>
+  document.getElementById("contactForm").addEventListener("submit", function (e) {
+    e.preventDefault(); // Impede o reload da página
+
+    const nome = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const telefone = document.getElementById("phone").value.trim();
+    const servico = document.getElementById("service").value;
+    const data = document.getElementById("date").value;
+    const mensagem = document.getElementById("message").value.trim();
+
+    if (!nome || !email || !telefone || !servico || !data) {
+      alert("Por favor, preencha todos os campos obrigatórios.");
+      return;
+    }
+
+    const texto = `*Agendamento de Horário*\n\n` +
+      `*Nome:* ${nome}\n` +
+      `*E-mail:* ${email}\n` +
+      `*Telefone:* ${telefone}\n` +
+      `*Serviço desejado:* ${servico}\n` +
+      `*Data preferencial:* ${data}\n` +
+      `*Mensagem/adicionais:* ${mensagem || "Nenhuma"}`;
+
+    const numero = "11997654322"; // <-- Substitua aqui pelo seu número
+
+    const link = `https://wa.me/${961326135}?text=${encodeURIComponent(texto)}`;
+    window.open(link, "_blank");
+
+    // Limpar o formulário (opcional)
+    document.getElementById("contactForm").reset();
+  });
+</script>
+
+    <!-- Footer -->
+    <footer class="bg-pink-500 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-6 md:mb-0">
+                    <div class="text-2xl font-bold text-primary mb-2">Ranifa Therapeutic Massage</div>
+                    <p>O seu bem-estar começa aqui.</p>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-8 md:grid-cols-3">
+                    <div>
+                        <h4 class="text-lg font-bold mb-3">Links</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#home" class="hover:text-primary transition">Início</a></li>
+                            <li><a href="#services" class="hover:text-primary transition">Serviços</a></li>
+                            <li><a href="#gallery" class="hover:text-primary transition">Galeria</a></li>
+                            <li><a href="#contact" class="hover:text-primary transition">Contato</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-lg font-bold mb-3">Serviços</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="hover:text-primary transition">Massagem Terapêutica</a></li>
+                            <li><a href="#" class="hover:text-primary transition">Massagem Desportiva</a></li>
+                            <li><a href="#" class="hover:text-primary transition">Massagem Relaxante</a></li>
+                            <li><a href="#" class="hover:text-primary transition">Massagem Crânio-facial</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-lg font-bold mb-3">Contato</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                </svg>
+                                +351 961326135
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                                ranifatome@gmail.com
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm">
+                <p>© 2026 Ranifa Therapeutic Massage. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+ <script src="script.js"></script>
+   
+</body>
+</html>
+
